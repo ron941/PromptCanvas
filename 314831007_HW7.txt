@@ -3,4 +3,4 @@ https://github.com/ron941/PromptCanvas
 
 Project: PromptCanvas — LLM-Assisted Prompt Refinement and Diffusion Image Generation
 
-Demo material is submitted separately as <StudentID>_HW7.mp4 or <StudentID>_HW7.png.
+Demo material is submitted separately as 314831007_HW7.mp4 or 314831007_HW7.png.
